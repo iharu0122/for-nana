@@ -119,9 +119,9 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 </style>
 <section id="quiz" class="scene" aria-label="Questions">
   <div class="qcard" id="qcard">
-    <div class="qph"><img id="qimg" src="img/peek.jpg" alt=""></div>
+    <div class="qph"><img id="qimg" src="img/squish.jpg" alt=""></div>
     <p class="qnote" id="qnote" aria-live="polite">question 1 of 3</p>
-    <h2 class="qq" id="qq">Am I the best boyfriend ever? 😌</h2>
+    <h2 class="qq" id="qq">Are you the cutest dumpling in the world? 🥟</h2>
     <div class="qrow" id="qrow"><button class="cta" id="yes">Yes</button><button class="no" id="no">No</button></div>
   </div>
 </section>
@@ -364,9 +364,9 @@ pad.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b)press
 
 /* questions with a No button that runs away */
 const Q=[
-  {img:'peek',note:'question 1 of 3',q:'Am I the best boyfriend ever? 😌',yes:'Yes',no:'No',win:'hearts',said:'correct answer 💯'},
-  {img:'boba',note:'question 2 of 3',q:'Do you love me more than bubble tea? 🧋',yes:'Yes',no:'No',win:'booth',said:'good. very good.'},
-  {img:'squish',note:'last one',q:'Do you miss me? 🥺',yes:'Yes',no:'So much',free:true,win:'smile',said:'miss you more 🥰'}
+  {img:'squish',note:'question 1 of 3',q:'Are you the cutest dumpling in the world? 🥟',yes:'Yes',no:'No',win:'hearts',said:'correct answer 💯'},
+  {img:'boba',note:'question 2 of 3',q:'Is 19 gonna be your best year yet? ✨',yes:'Yes',no:'No',win:'booth',said:'i’ll make sure of it ✨'},
+  {img:'peek',note:'last one',q:'Excited for your gifts? 🎁',yes:'Yes',no:'So excited',free:true,win:'smile',said:'good hehe, there’s many many 🎁'}
 ];
 const NOS=['No','are you sure?','really??','wrong button','try again','nope','not an option','pls 🥺'];
 const POUTS=[['pout','wrong button. pout mode on 😤'],['story','even your midnight pout says yes'],['sick','look, now you made yourself sad'],['sunset','the side eye. rethink it.'],['pout','the pout is getting worse'],['story',"okay now you're just being mean 😭"]];
